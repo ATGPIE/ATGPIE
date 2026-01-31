@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Doctor | MBBS/BSc Imperial College London
+
+Currently interested in exploring medtech
